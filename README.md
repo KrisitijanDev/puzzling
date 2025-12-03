@@ -1,3 +1,5 @@
+https://puzzling-sigma.vercel.app/
+
 # Puzzling Potions
 
 Open-source Match-3 game done in PixiJS. The goal of this project is to provide a simple and comprehensive example of professional game development using PixiJS technologies.
