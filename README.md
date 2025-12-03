@@ -25,22 +25,6 @@ This project is built on top of the following PixiJS-based libraries:
 -   NodeJS - https://nodejs.org/
 -   NPM - Comes with NodeJS, for package management
 
-# Setup & Run The Game
-
-```sh
-# Clone the repository
-git clone https://github.com/pixijs/open-games
-
-# Enter the project folder
-cd ./puzzling-potions
-
-# Install dependencies
-npm install
-
-# Start the project for development
-npm run start
-```
-
 # Building The Game
 
 ```sh
@@ -102,17 +86,3 @@ Feel free to use this project as a reference for your own game development. Use 
 # Contributions
 
 We encourage you to fork the repository and improve the game in any way you see fit. Share your improvements with the community by submitting pull requests to the original repository.
-
-# License
-
-This project is licensed under the [MIT License](https://opensource.org/licenses/MIT).
-
-## GSAP
-
-This game uses GSAP for its animations. You can use the free version of GSAP for some commercial projects. However please check the licensing options from [GreenSock](https://greensock.com/licensing/).
-
----
-
-> Author [Mauro](https://github.com/maurodetarso)
-
----
